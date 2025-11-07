@@ -11,6 +11,10 @@
             int myIntValue;
             int myIntValue2=42;
             myIntValue = myIntValue2 * 2;
+            double myDoubleValue = 4.75136;
+            myDoubleValue = 4;
+            
+
 
         }
     }
